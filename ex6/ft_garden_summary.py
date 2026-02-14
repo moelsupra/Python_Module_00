@@ -4,4 +4,4 @@ def ft_garden_summary():
 
     print(f"Garden: {name}")
     print(f"Plants: {nbr_plants}")
-    print("Growing well!")
+    print("Status: Growing well!")
